@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-900 text-white flex flex-col items-center justify-center min-h-screen;
+}
+img {
+  @apply w-40 mb-4;
+}
+h1 {
+  @apply text-3xl font-bold text-orange-500;
+}
+p {
+  @apply text-gray-400;
+}
